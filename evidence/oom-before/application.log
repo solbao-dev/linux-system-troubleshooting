@@ -1,0 +1,41 @@
+>>> Starting Agent Boot Sequence...
+[1/6] Checking User Account               [OK]
+   ... Running as service user 'learner' (uid=1001)
+[2/6] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/6] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/6] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/6] Verifying Log Permission            [OK]
+   ... Log directory is writable: /work/evidence/agent-home/logs
+[6/6] Verifying Mission Environment       [OK]
+   ... MEMORY_LIMIT=250MB, CPU_MAX_OCCUPY=40%, MULTI_THREAD_ENABLE=False
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+2026-10-21 16:26:46,255 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-10-21 16:26:46,258 [INFO] Agent listening at port 15034
+
+==================================================
+ [ Agent Initiate ] Resource Check 
+==================================================
+ [ MEMORY ] Limit: 250MB 		[ WARNING: Recommend Over 256MB ]
+ [ CPU    ] Limit: 40%  		[ OK ]
+ [ THREAD ] Concurrency: False 		[ OK ]
+--------------------------------------------------
+ >>> SYSTEM STATUS: STABLE. STARTING WORKLOAD MONITORING...
+==================================================
+
+2026-10-21 16:26:48,314 [INFO] [MemoryWorker] Current Heap: 25MB
+2026-10-21 16:26:51,377 [INFO] [MemoryWorker] Current Heap: 50MB
+2026-10-21 16:26:54,437 [INFO] [MemoryWorker] Current Heap: 75MB
+2026-10-21 16:26:57,508 [INFO] [MemoryWorker] Current Heap: 100MB
+2026-10-21 16:27:00,580 [INFO] [MemoryWorker] Current Heap: 125MB
+2026-10-21 16:27:03,658 [INFO] [MemoryWorker] Current Heap: 150MB
+2026-10-21 16:27:06,734 [INFO] [MemoryWorker] Current Heap: 175MB
+2026-10-21 16:27:09,814 [INFO] [MemoryWorker] Current Heap: 200MB
+2026-10-21 16:27:12,886 [INFO] [MemoryWorker] Current Heap: 225MB
+2026-10-21 16:27:15,957 [INFO] [MemoryWorker] Current Heap: 250MB
+2026-10-21 16:27:15,960 [CRITICAL] [MemoryGuard] Memory limit exceeded (250MB >= 250MB) / (Recommend Over 256MB)
+2026-10-21 16:27:15,962 [CRITICAL] [MemoryGuard] Self-terminating process 173 to prevent system instability.

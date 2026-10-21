@@ -1,0 +1,24 @@
+OOM AFTER 핵심 증거
+
+[settings.txt]
+MEMORY_LIMIT=500
+CPU_MAX_OCCUPY=40
+MULTI_THREAD_ENABLE=false
+
+[application.log 핵심 순서]
+All Boot Checks Passed!
+All tasks completed.
+Current Heap: 500MB
+Memory Usage Reached Limit (500MB). Starting cleanup...
+Memory Cache Flushed. Process Stabilized.
+MEMORY RECOVERED (Cache Cleared)
+Current Heap: 25MB
+
+[함께 실행된 CPU 보호 흐름]
+Peak reached (40.00%). Starting cooldown...
+Cooldown complete (5.00%). Resuming load increase...
+
+[monitor.log 핵심 결과]
+관찰 시간 동안 PROCESS_EXITED 없이 프로세스 상태 기록
+
+원본 로그: application.log, monitor.log

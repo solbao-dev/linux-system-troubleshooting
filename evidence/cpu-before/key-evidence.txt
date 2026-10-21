@@ -1,0 +1,13 @@
+CPU BEFORE 핵심 증거
+
+[settings.txt]
+MEMORY_LIMIT=500
+CPU_MAX_OCCUPY=40
+MULTI_THREAD_ENABLE=false
+
+[application.log 핵심 순서]
+Peak reached (40.00%). Starting cooldown...
+Current Load: 40.00%
+
+[monitor.log 해석]
+Linux %CPU는 앱 내부 Current Load와 별도 지표이며 지속적인 급상승은 관찰되지 않음

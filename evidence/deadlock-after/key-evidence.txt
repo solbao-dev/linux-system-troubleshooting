@@ -1,0 +1,9 @@
+DEADLOCK AFTER 핵심 증거
+
+[settings.txt]
+MEMORY_LIMIT=500
+CPU_MAX_OCCUPY=40
+MULTI_THREAD_ENABLE=false
+
+[application.log 핵심 결과]
+[Scheduler] All tasks completed.

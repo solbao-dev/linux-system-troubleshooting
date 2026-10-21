@@ -1,0 +1,8 @@
+tmp/
+.runtime/
+assignment/
+.assignment/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db

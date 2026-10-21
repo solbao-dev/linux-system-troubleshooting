@@ -1,0 +1,13 @@
+CPU AFTER 핵심 증거
+
+[settings.txt]
+MEMORY_LIMIT=500
+CPU_MAX_OCCUPY=80
+MULTI_THREAD_ENABLE=false
+
+[application.log 핵심 순서]
+Current Load: 53.99%
+CPU Threshold Violated!
+
+[monitor.log 해석]
+Linux %CPU는 약 1~2% 수준이었고 앱 내부 부하와 다른 값임
