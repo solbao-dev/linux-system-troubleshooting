@@ -1,6 +1,6 @@
 # Linux 시스템 장애 분석
 
-`agent-leak-app`을 격리된 Linux 컨테이너에서 실행하며 **OOM Crash(Out Of Memory, 메모리 부족)**, **CPU Latency(Central Processing Unit 지연)**, **Deadlock(교착상태)**을 직접 관찰한 실습이다.
+`agent-leak-app`을 격리된 Linux 컨테이너에서 실행하며 **OOM Crash(Out Of Memory, 메모리 부족)**, **CPU Latency(Central Processing Unit 지연)**, **Deadlock(교착상태)** 을 직접 관찰한 실습이다.
 
 앱 로그와 Linux 프로세스 관찰 결과를 함께 기록했다. 원본 증거는 `evidence/`, 장애별 분석은 `reports/`에 보관했다.
 
